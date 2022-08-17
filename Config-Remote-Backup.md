@@ -3,6 +3,7 @@ This functionality allows you to perform the backup of your `klipper_config` fol
 
 ## Prerequisites
 
+- Basic knowledge of shell commands
 - Git installed on your pi
 - A GitHub Account
 - [G-Code Shell Command Extension](https://github.com/th33xitus/kiauh/blob/master/docs/gcode_shell_command.md) installed via Kiauh on your pi
@@ -40,8 +41,10 @@ It doesn't matter if you choose to make it public or private.
 After creating the repository you should see some instructions to connect your local repository to your remote one.
 
 Here is an example of the instructions that you should see with a small addition required
+
 ```Shell
 cd /home/pi/klipper_config
+
 echo "# MyAmazingKlipperConfig" >> README.md
 git init
 git add README.md
@@ -51,4 +54,34 @@ git remote add origin replace_this_with_your_repo_url
 git push -u origin main
 ```
 
-Is important that before 
+This set of commands provided by GitHub will basically initiate a new local repository in your pi so before initialising it you must navigate to the folder that you want to backup on GitHub and in our example, this is done with the command `cd /home/pi/klipper_config`.
+
+If everything goes well you should see a confirmation in the console saying that the push was successfully done to the remote repository.
+
+#### Step 3 - Setting up a script for the remote backup
+
+Inside the `klipper_config` folder create another folder called `scripts` using the mkdir command.
+
+Move inside the folder and create the script for the remote backup with the following command:
+
+```Shell
+cd scripts
+nano ./remote_backup.sh
+```
+
+Copy and paste the following script content inside the terminal
+
+```Shell
+#!/bin/bash
+git -C ~/klipper_config pull
+git -C ~/klipper_config add .
+git -C ~/klipper_config commit -m "`date`"
+git -C ~/klipper_config push
+```
+
+Save using `Ctrl+O` then run the following command to make the script executable
+
+```Shell
+sudo chmod +x ./remote_backup.sh
+```
+
