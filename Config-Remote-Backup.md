@@ -4,6 +4,7 @@ This functionality allows you to perform the backup of your `klipper_config` fol
 ## Prerequisites
 
 - Git installed on your pi
+- A GitHub Account
 - [G-Code Shell Command Extension](https://github.com/th33xitus/kiauh/blob/master/docs/gcode_shell_command.md) installed via Kiauh on your pi
 
 ## How to setup the remote backup
@@ -31,3 +32,23 @@ No need to follow the `Generating a new SSH key for a hardware security key` sec
 After the generation of your SSH Key, as suggested already in the GitHub instruction, add your new ssh key to your GitHub account as described [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account#about-addition-of-ssh-keys-to-your-account)
 
 #### Step 2 - Create a remote git repository for our configuration
+
+Now is the time to create a remote repository where we are going to upload all our configuration files.
+To do so login into your GitHub account a create a new Repository under your profile.
+It doesn't matter if you choose to make it public or private.
+
+After creating the repository you should see some instructions to connect your local repository to your remote one.
+
+Here is an example of the instructions that you should see with a small addition required
+```Shell
+cd /home/pi/klipper_config
+echo "# MyAmazingKlipperConfig" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin replace_this_with_your_repo_url
+git push -u origin main
+```
+
+Is important that before 
