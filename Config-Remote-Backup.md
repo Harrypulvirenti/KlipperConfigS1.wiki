@@ -1,0 +1,1 @@
+On this page, we will describe in detail how to setup correctly the backup functionality built-in in this Klipper setup.
