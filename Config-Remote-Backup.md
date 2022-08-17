@@ -85,3 +85,30 @@ Save using `Ctrl+O` then run the following command to make the script executable
 sudo chmod +x ./remote_backup.sh
 ```
 
+#### Step 4 - Setting up the macro for the remote backup
+
+At this point, the only thing left to do is to setup a macro that will allow us to easily trigger the remote backup from the Klipper dashboard.
+
+If you have installed correctly the G-Code Shell Command Extension you should have a file called `shell_command.cfg` inside your configuration folder.
+
+Paste this new command inside the file
+
+```Shell
+[gcode_shell_command remote_backup]
+command: ~/klipper_config/scripts/remote_backup.sh
+timeout: 10.
+verbose: True
+```
+
+and inside the file where all your macros are located add this new macro:
+
+```Shell
+[gcode_macro SAVE_CONFIG_REMOTE]
+description: "Macro to perform an upload of the configuration to a GitHub repo"
+gcode:
+    RUN_SHELL_COMMAND CMD=remote_backup
+```
+
+Save and restart and after this, you should be able to manually trigger the remote backup of your Klipper configuration using the macro that we just created.
+
+### Scheduling the Remote backup via a System Service
