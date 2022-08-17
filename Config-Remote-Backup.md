@@ -18,5 +18,16 @@ If you don't want to configure the auto backup and have a macro to trigger manua
 
 This part of the configuration is the mandatory one so make sure to follow all the steps in the correct order.
 
-**Step 1**
+#### Step 1 - Setup of the GitHub SSH key
 
+Generate a new SSH key that will be used by your git installation to automatically authenticate to your remote repository and upload the changes detected in your `klipper_config` folder.
+
+To do so follow the instruction that you can find [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#generating-a-new-ssh-key)
+
+> Note:
+You need to follow the first two sections of the guide provider: `Generating a new SSH key` and `Adding your SSH key to the ssh-agent`.
+No need to follow the `Generating a new SSH key for a hardware security key` section
+
+After the generation of your SSH Key, as suggested already in the GitHub instruction, add your new ssh key to your GitHub account as described [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account#about-addition-of-ssh-keys-to-your-account)
+
+#### Step 2 - Create a remote git repository for our configuration
