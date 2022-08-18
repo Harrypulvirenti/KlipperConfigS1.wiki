@@ -112,3 +112,40 @@ gcode:
 Save and restart and after this, you should be able to manually trigger the remote backup of your Klipper configuration using the macro that we just created.
 
 ### Scheduling the Remote backup via a System Service
+
+Now we need to schedule a system service that will automatically trigger the remote backup for us.
+
+Execute these commands to create the service that we need in the right location
+```Shell
+cd /etc/systemd/system
+sudo nano ./KlipperBackup.service
+```
+
+Now as we did before copy and paste the following code inside the terminal and save it with "Ctrl+O"
+
+```Shell
+[Unit]
+Description=Klipper Config backup service
+After=network-online.target
+Requires=network-online.target
+
+[Service]
+Type=simple
+Restart=always
+User=pi
+WorkingDirectory=/home/pi/klipper_config
+ExecStart= /home/pi/klipper_config/scripts/remote_backup.sh
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Enable the new service that we just created with the following commands:
+
+```Shell
+sudo systemctl daemon-reload
+sudo systemctl enable KlipperBackup
+sudo systemctl restart KlipperBackup
+```
+
+The last thing that we want to do is to schedule a ser
