@@ -113,9 +113,10 @@ Save and restart and after this, you should be able to manually trigger the remo
 
 ### Scheduling the Remote backup via a System Service
 
-Now we need to schedule a system service that will automatically trigger the remote backup for us.
+#### Step 5 - Create a System Service to automatically trigger the remote backup
 
 Execute these commands to create the service that we need in the right location
+
 ```Shell
 cd /etc/systemd/system
 sudo nano ./KlipperBackup.service
@@ -147,5 +148,40 @@ sudo systemctl daemon-reload
 sudo systemctl enable KlipperBackup
 sudo systemctl restart KlipperBackup
 ```
+#### Step 6 - Schedule the System Service execution using a timer
 
-The last thing that we want to do is to schedule a ser
+The last thing that we need to do is to actually schedule the service that we just created.
+
+Create it with the following command
+
+```Shell
+sudo nano ./KlipperBackup.timer
+```
+
+and paste the following content inside the terminal
+
+```Shell
+[Unit]
+Description=Run Klipper Backup service periodically
+
+[Timer]
+Unit=KlipperBackup.service
+OnCalendar=Mon..Sat 01:00
+
+[Install]
+WantedBy=timers.target
+```
+
+Enable the timer with the following command
+
+```Shell
+systemctl enable --now KlipperBackup.timer
+```
+
+And we are done!
+The timer that we just created will execute the backup service for us every day at 01:00 of the night but you can easily change
+this value updating configuration inside the timer.
+
+You can check that the timer is correctly scheduled by using the `systemctl list-timers` command.
+
+I hope that this small guide was useful for you and happy printing!
