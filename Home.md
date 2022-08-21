@@ -2,5 +2,5 @@ Welcome to the KlipperConfigS1 wiki!
 
 List of functionalities:
 
-- [UART Connection with the Creality Board]
+- [UART Connection with the Creality Board](https://github.com/Harrypulvirenti/KlipperConfigS1/wiki/UART-Connection)
 - [Configuration Auto-Backup](https://github.com/Harrypulvirenti/KlipperConfigS1/wiki/Config-Remote-Backup)
