@@ -8,4 +8,10 @@ This will allow us to integrate the Raspberry inside the printer and have the co
 
 ## Preparation of the Raspberry Pi
 
-To allow the Raspberry Pi to communicate with the Mainboard we need to enable the UART communication in 
+To allow the Raspberry Pi to communicate with the Mainboard we need to enable the UART communication.
+To do so connect in ssh with your Pi and digit the following command:
+
+```Shell
+sudo raspi-config
+```
+
