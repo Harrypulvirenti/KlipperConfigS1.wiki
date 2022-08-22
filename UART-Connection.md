@@ -108,8 +108,9 @@ This step is straightforward as we just need to update our printer.cfg configura
 serial: /dev/ttyAMA0
 restart_method: command
 ```
+## Wiring
 
-### Step 4 - Wiring the Raspberry to the Motherboard
+### Step 4 - Wiring the Raspberry Pi
 
 For this step, we need 3 wires to connect the Raspberry with the Motherboard of the printer.
 In general, is recommended to have the shorter possible cables but, in case you need to place the Raspberry far away from the printer, is possible to use shield cables.
