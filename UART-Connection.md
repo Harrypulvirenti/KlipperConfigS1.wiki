@@ -92,3 +92,19 @@ If you see an output like the following one it means that you successfully assig
 
 ![](https://i.imgur.com/rQVlH7P.png)
 
+> Note:
+Is also possible that you find the UART Protocol correctly configured from the beginning.
+If you find that the output of the `ls -l /dev` is like the one shown above you are already good to go.
+
+More details about the Raspberry Pi 3 UART protocol can be found [here](https://www.electronicwings.com/raspberry-pi/raspberry-pi-uart-communication-using-python-and-c#:~:text=UART%20(Universal%20Asynchronous%20Receiver%2FTransmitter,is%20transferred%20at%20a%20time)
+
+### Step 3 - Update the Klipper printer.cfg file
+
+This step is straightforward as we just need to update our printer.cfg configuration file with the following settings for the mcu
+
+```Shell
+[mcu]
+# Previously was serial: /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0
+serial: /dev/ttyAMA0
+restart_method: command
+```
