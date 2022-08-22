@@ -119,10 +119,10 @@ I strongly recommend to use some good quality USB cable, cut it and replace the 
 
 These are the parts that we need:
 
-<img src="https://i.imgur.com/aXgETdf.jpg" alt="connector" width="200"/>
+<img src="https://i.imgur.com/aXgETdf.jpg" alt="connector" height="600"/>
 
-![](https://i.imgur.com/ECkMKmc.jpg)
+<img src="https://i.imgur.com/ECkMKmc.jpg" alt="cable" height="600"/>
 
 Now let's start with the preparation of the connection for the Raspberry side.
 
-![](https://i.imgur.com/hRAUWa1.png)
+<img src="https://i.imgur.com/hRAUWa1.png" alt="cable" height="600"/>
