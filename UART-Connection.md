@@ -119,7 +119,7 @@ I strongly recommend to use some good quality USB cable, cut it and replace the 
 
 These are the parts that we need:
 
-![](https://i.imgur.com/aXgETdf.jpg)
+<img src="https://i.imgur.com/aXgETdf.jpg" alt="connector" width="200"/>
 
 ![](https://i.imgur.com/ECkMKmc.jpg)
 
