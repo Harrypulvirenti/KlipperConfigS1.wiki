@@ -49,3 +49,46 @@ ls -l /dev
 And we look for `serial0` and `serial1` we should find something like this:
 
 ![](https://i.imgur.com/2mdpTRt.png)
+
+In this case, `serial0` is representing our GPIO UART connection and `serial1` is our Bluetooth serial connection.
+`ttyS0` is the `mini UART` protocol and `ttyAMA0` is the `PL011 UART` protocol.
+
+As we can notice from the image above our `serial0` is mapped to `ttyS0` so we need to change this setting too.
+
+To swap the UART ports, open file config.txt as shown below:
+
+```Shell
+sudo nano /boot/config.txt
+```
+
+After this add one of the following settings in the configuration file if you are using a Raspberry Pi 3:
+
+```Shell
+dtoverlay = pi3-miniuart-bt
+```
+
+or
+
+```Shell
+dtoverlay = pi3-disable-bt
+```
+
+or if you are using a Raspberry Pi 4 the following one
+
+```Shell
+enable_uart=1
+dtoverlay=disable-bt
+```
+
+Save with `Ctrl+O` and reboot your Pi.
+
+After the reboot, run again the following command to check the mapping of our UART Protocols:
+
+```Shell
+ls -l /dev
+```
+
+If you see an output like the following one it means that you successfully assigned the right protocol to the GPIO Pins UART connection:
+
+![](https://i.imgur.com/rQVlH7P.png)
+
