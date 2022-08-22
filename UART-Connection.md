@@ -96,7 +96,7 @@ If you see an output like the following one it means that you successfully assig
 Is also possible that you find the UART Protocol correctly configured from the beginning.
 If you find that the output of the `ls -l /dev` is like the one shown above you are already good to go.
 
-More details about the Raspberry Pi 3 UART protocol can be found [here](https://www.electronicwings.com/raspberry-pi/raspberry-pi-uart-communication-using-python-and-c#:~:text=UART%20(Universal%20Asynchronous%20Receiver%2FTransmitter,is%20transferred%20at%20a%20time)
+More details about the Raspberry Pi 3 UART protocol can be found [here](https://www.electronicwings.com/raspberry-pi/raspberry-pi-uart-communication-using-python-and-c)
 
 ### Step 3 - Update the Klipper printer.cfg file
 
@@ -108,3 +108,14 @@ This step is straightforward as we just need to update our printer.cfg configura
 serial: /dev/ttyAMA0
 restart_method: command
 ```
+
+### Step 4 - Wiring the Raspberry to the Motherboard
+
+For this step, we need 3 wires to connect the Raspberry with the Motherboard of the printer.
+In general, is recommended to have the shorter possible cables but, in case you need to place the Raspberry far away from the printer, is possible to use shield cables.
+This is because a long cable is more prone to suffer from interference that can cause errors of communication between the Raspberry and the Printer.
+
+I strongly recommend to use some good quality USB cable, cut it and replace the USB connectors with some female Dupont ones.
+
+These are the parts that we need:
+
