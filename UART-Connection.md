@@ -157,9 +157,7 @@ Route your cable to the motherboard as shown:
 
 And connect the pins to the motherboard display connector as shown:
 
-![](https://i.imgur.com/EzUxsaa.png =600x)
-
-<img src="https://i.imgur.com/EzUxsaa.png" alt="cable" height="600" width="auto"/>
+<img src="https://i.imgur.com/EzUxsaa.png" alt="cable" height="600"/>
 
 <img src="https://i.imgur.com/N4kvNGv.jpg" alt="cable" height="600"/>
 
