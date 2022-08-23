@@ -155,10 +155,23 @@ Route your cable to the motherboard as shown:
 
 <img src="https://i.imgur.com/RqH1hkZ.jpg" alt="cable" width="600"/>
 
-Now here is how we need to connect the pins to the motherboard display connector:
+And connect the pins to the motherboard display connector as shown:
 
 <img src="https://i.imgur.com/EzUxsaa.png" alt="cable" height="600"/>
 
 <img src="https://i.imgur.com/N4kvNGv.jpg" alt="cable" height="600"/>
 
+Done!
 
+## Updating the Motherboard firmware
+
+### Step 6 - Flash the motherboard
+
+We have one last step, update the printer motherboard firmware to be able to communicate via serial communication instead of USB.
+
+To prepare the firmware correctly use update the configuration using the `make menuconfig` command and change the following settings:
+
+- Select "Enable extra low-level configuration options"
+- Serial (on USART2 PA3/PA2)
+
+Now we just need to build the firmware, flash it and enjoy your printer!
