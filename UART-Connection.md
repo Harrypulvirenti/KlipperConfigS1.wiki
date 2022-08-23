@@ -139,3 +139,26 @@ We need to use pins 6, 8 and 10 so in this case since the pins are aligned I sug
 I also suggest using black wire as the ground one so it will be easier to understand how to plug the connector to the Raspberry Pi later on.
 
 <img src="https://i.imgur.com/WuuX4En.jpg" alt="cable" width="600"/>
+
+### Step 5 - Wiring the Printer Motherboard
+
+Now is time to connect the Raspberry to the Printer Motherboard and for this step you need to locate the TX and RX pins inside your motherboard.
+
+We need to connect the TX of the Raspberry Pi with the RX of the Motherboard and the RX of the Raspberry Pi with the TX of the Motherboard.
+We will also need to connect the ground pin of the Raspberry Pi with the ground pin of the Motherboard.
+
+For our Creality Ender 3 S1 stock motherboard the pins that we need are located inside the display connector so in this case we just need the pinout of this cable instead of the pinout of the entire motherboard.
+
+Prepare your cable cutting it to be as short as possible and as Dupont connector, I suggest using the single pin ones.
+
+Route your cable to the motherboard as shown:
+
+<img src="https://i.imgur.com/RqH1hkZ.jpg" alt="cable" width="600"/>
+
+Now here is how we need to connect the pins to the motherboard display connector:
+
+<img src="https://i.imgur.com/EzUxsaa.png" alt="cable" height="600"/>
+
+<img src="https://i.imgur.com/N4kvNGv.jpg" alt="cable" height="600"/>
+
+
