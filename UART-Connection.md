@@ -110,8 +110,6 @@ restart_method: command
 ```
 ## Wiring
 
-### Step 4 - Wiring the Raspberry Pi
-
 For this step, we need 3 wires to connect the Raspberry with the Motherboard of the printer.
 In general, is recommended to have the shorter possible cables but, in case you need to place the Raspberry far away from the printer, is possible to use shield cables.
 This is because a long cable is more prone to suffer from interference that can cause errors of communication between the Raspberry and the Printer.
@@ -124,6 +122,10 @@ These are the parts that we need:
 
 <img src="https://i.imgur.com/ECkMKmc.jpg" alt="cable" height="600"/>
 
+### Step 4 - Wiring the Raspberry Pi
+
 Now let's start with the preparation of the connection for the Raspberry side.
+
+This is the pinout of a Raspberry Pi
 
 <img src="https://i.imgur.com/hRAUWa1.png" alt="cable" height="600"/>
