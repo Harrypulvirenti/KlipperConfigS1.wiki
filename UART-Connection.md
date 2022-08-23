@@ -118,9 +118,9 @@ I strongly recommend to use some good quality USB cable, cut it and replace the 
 
 These are the parts that we need:
 
-<img src="https://i.imgur.com/aXgETdf.jpg" alt="connector" height="600"/>
+![](https://i.imgur.com/aXgETdf.jpg)
 
-<img src="https://i.imgur.com/ECkMKmc.jpg" alt="cable" height="600"/>
+![](https://i.imgur.com/ECkMKmc.jpg)
 
 ### Step 4 - Wiring the Raspberry Pi
 
@@ -128,17 +128,15 @@ Now let's start with the preparation of the connection for the Raspberry side.
 
 This is the pinout of a Raspberry Pi
 
-<img src="https://i.imgur.com/hRAUWa1.png" alt="cable" height="600"/>
-
+![](https://i.imgur.com/hRAUWa1.png)
 
 We need to use pins 6, 8 and 10 so in this case since the pins are aligned I suggest preparing a Dupont connector with at least 3 slots like the following one:
 
-<img src="https://i.imgur.com/3thpIYS.jpg" alt="cable" height="600"/>
-
+![](https://i.imgur.com/3thpIYS.jpg)
 
 I also suggest using black wire as the ground one so it will be easier to understand how to plug the connector to the Raspberry Pi later on.
 
-<img src="https://i.imgur.com/WuuX4En.jpg" alt="cable" width="600"/>
+![](https://i.imgur.com/WuuX4En.jpg)
 
 ### Step 5 - Wiring the Printer Motherboard
 
@@ -153,13 +151,13 @@ Prepare your cable cutting it to be as short as possible and as Dupont connector
 
 Route your cable to the motherboard as shown:
 
-<img src="https://i.imgur.com/RqH1hkZ.jpg" alt="cable" width="600"/>
+![](https://i.imgur.com/RqH1hkZ.jpg)
 
 And connect the pins to the motherboard display connector as shown:
 
-<img src="https://i.imgur.com/EzUxsaa.png" alt="cable" height="600"/>
+![](https://i.imgur.com/EzUxsaa.png)
 
-<img src="https://i.imgur.com/N4kvNGv.jpg" alt="cable" height="600"/>
+![](https://i.imgur.com/N4kvNGv.jpg)
 
 Done!
 
