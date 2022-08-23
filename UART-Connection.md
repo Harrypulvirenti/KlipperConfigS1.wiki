@@ -129,3 +129,11 @@ Now let's start with the preparation of the connection for the Raspberry side.
 This is the pinout of a Raspberry Pi
 
 <img src="https://i.imgur.com/hRAUWa1.png" alt="cable" height="600"/>
+
+We need to use pins 6, 8 and 10 so in this case since the pins are aligned I suggest preparing a Dupont connector with at least 3 slots like the following one:
+
+<img src="https://i.imgur.com/3thpIYS.jpg" alt="cable" height="600"/>
+
+I also suggest using black wire as the ground one so it will be easier to understand how to plug the connector to the Raspberry Pi later on.
+
+<img src="https://i.imgur.com/WuuX4En.jpg" alt="cable" width="600"/>
