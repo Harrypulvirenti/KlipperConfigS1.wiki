@@ -91,12 +91,20 @@ gcode:
     RUN_SHELL_COMMAND CMD=generate_resonance_graph PARAMS={axe}
 ```
 
-And that's it!
-
 ## Test the Macro
 
 To test the Macro you just need to run the following command inside the Klipper console `GENERATE_RESONANCES_GRAPH AXIS=X`
 This command will launch the Macro and execute the resonance test on the X axe.
 You can do the same for the Y axe but remember that the AXIS parameter is mandatory.
 
-When you finished with the testing you should see a new folder inside the 
+When you finished with the testing you should see a new folder inside the config files of your Klipper interface
+
+![](https://i.imgur.com/ytvGIXq.png)
+
+Go inside the resonances folder and you will find all the results of the resonance test that you just did
+
+![](https://i.imgur.com/Kk6CnE7.png)
+
+And that's it!
+
+Enjoy this Macro and Happy Printing!
